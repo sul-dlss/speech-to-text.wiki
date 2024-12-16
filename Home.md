@@ -11,4 +11,6 @@ This will become deprecated at some point.  Info as of Dec 16 2024
 5. The code is updated from Github via a `git pull`.
 6. Look in history for `docker build` command in order to build the updated container.  Command is `docker build --tag sul-speech-to-text .`
 7. Building the container may take a while.
-8. 
+8. `docker images` shows the built images
+9. `docker ps` shows the running images
+10. `docker logs <CONTAINER ID>` shows the logs from the running container.  Add a `--follow` to follow the logs.
