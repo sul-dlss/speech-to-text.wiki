@@ -12,7 +12,7 @@ This will become deprecated at some point.  Info as of Dec 16 2024
 6. Look in history for `docker build` command in order to build the updated container.  Command is `docker build --tag sul-speech-to-text .`
 7. Building the container may take a while.
 8. `docker images` shows the built images
-9. `docker ps` shows the running images
+9. `docker ps` shows the running images with container IDs
 10. `docker logs <CONTAINER ID>` shows the logs from the running container.  Add a `--follow` to follow the logs.
 11. `docker stop <CONTAINER ID>` to force stop it from running.
 12. `docker rmi <IMAGE ID>` to remove old images to save space.  You may need to remove the container first with `docker rm <CONTAINER ID>`.  `docker ps -a` to see containers.
