@@ -16,5 +16,5 @@ This will become deprecated at some point.  Info as of Dec 16 2024
 10. `docker logs <CONTAINER ID>` shows the logs from the running container.  Add a `--follow` to follow the logs.
 11. `docker stop <CONTAINER ID>` to force stop it from running.
 12. `docker rmi <CONTAINER ID>` to remove old images to save space.  You may need to remove the container first with `docker rm <CONTAINER ID>`.  `docker ps -a` to see containers.
-13. `docker run --rm --detach --env-file .[env.qa](http://env.qa/) --gpus all sul-speech-to-text` to start it up again.
+13. `docker run --rm --detach --env-file .env.qa --gpus all sul-speech-to-text` to start it up again.
 
