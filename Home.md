@@ -9,7 +9,7 @@ This will become deprecated at some point.  Info as of Dec 16 2024
 3. speech-to-text repo has been cloned on the instance.  It is in the `speech-to-text` folder.
 4. The `.env` files are placed on the server with specific configuration.
 5. The code is updated from Github via a `git pull`.
-6. Look in history for `docker build` command in order to build the updated container.  Command is `docker build --tag sul-speech-to-text .`
+6. If you need to build an updated container, look in history for `docker build` command in order to build the updated container.  Command is `docker build --tag sul-speech-to-text .`  Note that you must be in the `speech-to-text` folder to build the image.
 7. Building the container may take a while.
 8. `docker images` shows the built images
 9. `docker ps` shows the running images with container IDs
